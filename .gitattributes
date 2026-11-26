@@ -1,0 +1,2 @@
+# .reg files are UTF-16 LE with CRLF; keep them byte-for-byte
+*.reg binary
