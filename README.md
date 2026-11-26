@@ -6,17 +6,17 @@ On Windows 11 these entries show up under **Show more options** (or Shift + righ
 
 ## What's included
 
-| File | What it does |
-| --- | --- |
-| `Add Safe Mode Context Menu.reg` | Adds a **Safe Mode** submenu with four options: Normal Mode, Safe Mode, Safe Mode with Networking, Safe Mode with Command Prompt |
-| `Remove Safe Mode Context Menu.reg` | Removes the Safe Mode submenu |
-| `Boot to UEFI Firmware Settings Add to Top.reg` | Adds **Boot to BIOS** at the top of the menu |
-| `Boot to UEFI Firmware Settings Add to Bottom.reg` | Adds **Boot to BIOS** at the bottom of the menu |
-| `Boot to UEFI Firmware Settings - Remove.reg` | Removes the Boot to BIOS entry |
+| File | What it does | Download |
+| --- | --- | --- |
+| `Add Safe Mode Context Menu.reg` | Adds a **Safe Mode** submenu with four options: Normal Mode, Safe Mode, Safe Mode with Networking, Safe Mode with Command Prompt | [Download](https://sugarbutterbuns.github.io/windows-boot-context-menu/Add%20Safe%20Mode%20Context%20Menu.reg) |
+| `Remove Safe Mode Context Menu.reg` | Removes the Safe Mode submenu | [Download](https://sugarbutterbuns.github.io/windows-boot-context-menu/Remove%20Safe%20Mode%20Context%20Menu.reg) |
+| `Boot to UEFI Firmware Settings Add to Top.reg` | Adds **Boot to BIOS** at the top of the menu | [Download](https://sugarbutterbuns.github.io/windows-boot-context-menu/Boot%20to%20UEFI%20Firmware%20Settings%20Add%20to%20Top.reg) |
+| `Boot to UEFI Firmware Settings Add to Bottom.reg` | Adds **Boot to BIOS** at the bottom of the menu | [Download](https://sugarbutterbuns.github.io/windows-boot-context-menu/Boot%20to%20UEFI%20Firmware%20Settings%20Add%20to%20Bottom.reg) |
+| `Boot to UEFI Firmware Settings - Remove.reg` | Removes the Boot to BIOS entry | [Download](https://sugarbutterbuns.github.io/windows-boot-context-menu/Boot%20to%20UEFI%20Firmware%20Settings%20-%20Remove.reg) |
 
 ## How to use
 
-1. Download the `.reg` file you want.
+1. Click **Download** next to the `.reg` file you want.
 2. Double-click it and accept the prompts to merge it into the registry.
 3. Right-click the desktop to see the new entry.
 
